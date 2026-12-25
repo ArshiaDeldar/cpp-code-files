@@ -1,15 +1,16 @@
 #include <iostream>
 using namespace std;
 int main(){
-  int n,s,temp;
-  s = 0;
-  cin>>n;
-  for (int i = 1;i<=n;i++){
-    temp = 1;
-    for(int j = 1;j<=i;j++){
-      temp = temp * i;
-    }
-    s = s + temp;
-  }
-  cout<<s;
+  // bitwise operators and its aplications
+  // & | ~ ^ << >>
+  // condition/loop tamrin otherslides moretamrin
+  // what do the control characters do
+  float radius, area;
+  const float pi = 3.14;
+  cout<<"Please enter the radius:\n";
+  cin>>radius;
+  
+  area = pi * radius * radius;
+  cout<<"The area of the circle is: "<<area;
+  return 0;
 }
